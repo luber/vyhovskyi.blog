@@ -9,3 +9,10 @@ export const PILLARS: Record<string, string> = {
   blockchain: 'Blockchain & crypto',
   quantum: 'Quantum computing',
 };
+
+export const PILLAR_BLURBS: Record<string, string> = {
+  engineering: 'Architecture, .NET, cloud native, and how the craft is changing.',
+  ai: 'What actually works when AI meets real engineering work.',
+  blockchain: 'The engineering side of chains and smart contracts. No price talk.',
+  quantum: 'Learning quantum computing in public, as a developer.',
+};

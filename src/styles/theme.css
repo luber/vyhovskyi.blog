@@ -1,0 +1,22 @@
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+:root {
+  --font-head: 'Space Grotesk Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, sans-serif;
+  --font-ui: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+  --prose-size: 1.05rem;
+  --bg: #0b0f14; --fg: #e6edf3; --fg-strong: #ffffff; --muted: #8b98a5; --accent: #3ddc97; --rule: #1d2630; --hover: #131b24;
+  --code-bg: #131b24; --header-bg: rgba(11,15,20,.8);
+  --mark-bg: #3ddc97; --mark-fg: #0b0f14; --mark-radius: 6px; --chip-radius: 6px;
+  --card-pad-x: 1.5rem; --card-gap: 1rem; --card-radius: 12px; --card-bg: #0f151c;
+  --card-border: 1px solid #1d2630; --card-border-bottom: 1px solid #1d2630;
+  --card-hover-transform: translateY(-2px); --card-hover-shadow: 0 0 0 1px #3ddc9755, 0 10px 30px -10px #3ddc9733;
+  --c-eng: #5cb8ff; --c-ai: #3ddc97; --c-chain: #ffc857; --c-quantum: #c792ea;
+  color-scheme: dark;
+}
+body { background-image: radial-gradient(#ffffff0a 1px, transparent 1px); background-size: 22px 22px; }
+.hero-kicker::before { content: '> '; }
+.hero-title { background: linear-gradient(90deg, #e6edf3 30%, #3ddc97); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.section-label::before { content: '// '; color: var(--accent); }

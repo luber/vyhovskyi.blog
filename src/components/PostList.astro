@@ -1,17 +1,23 @@
 ---
 import type { CollectionEntry } from 'astro:content';
-import { formatDate } from '../lib/posts';
+import { formatDate, readingTime } from '../lib/posts';
+import TagChip from './TagChip.astro';
 
 interface Props { posts: CollectionEntry<'blog'>[] }
 const { posts } = Astro.props;
 ---
-<ul class="posts">
+<ul class="post-list">
   {posts.map((post) => (
-    <li>
-      <span class="date">{formatDate(post.data.pubDate)}</span>
-      <a class="title" href={`/blog/${post.id}/`}>{post.data.title}</a>
-      {post.data.draft && <span class="draft-badge">draft</span>}
-      <p>{post.data.description}</p>
+    <li class="post-card">
+      <div class="post-card-meta">
+        <time datetime={post.data.pubDate.toISOString()}>{formatDate(post.data.pubDate)}</time>
+        <span class="dot">·</span>
+        <span>{readingTime(post)}</span>
+        {post.data.draft && <span class="draft-badge">draft</span>}
+      </div>
+      <h2 class="post-card-title"><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
+      <p class="post-card-desc">{post.data.description}</p>
+      <div class="chips">{post.data.tags.map((t) => <TagChip tag={t} />)}</div>
     </li>
   ))}
 </ul>
