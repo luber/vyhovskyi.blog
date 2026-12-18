@@ -14,6 +14,6 @@ This blog is a practitioner's notebook: fewer predictions, more "I tried this, h
 - **Blockchain and crypto**: the engineering side. No price talk.
 - **Quantum computing**: learning in public, as a developer.
 
-This blog started in 2011 on WordPress and restarted here in 2027.
+This blog started in 2011 on [WordPress](https://vyhovskyy.wordpress.com/) and restarted here in 2027.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/lyubomyrvyhovskyy/) and [GitHub](https://github.com/luber).
