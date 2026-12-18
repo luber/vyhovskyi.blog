@@ -3,5 +3,5 @@ import Base from './Base.astro';
 const { frontmatter } = Astro.props;
 ---
 <Base title={frontmatter.title}>
-  <slot />
+  <article class="post"><div class="prose"><slot /></div></article>
 </Base>
