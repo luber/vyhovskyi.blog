@@ -11,7 +11,7 @@ This blog is a practitioner's notebook: fewer predictions, more "I tried this, h
 
 - **Software engineering**: architecture, .NET, cloud native, and how the craft is changing.
 - **AI**: what actually works when you put AI into real engineering work, and where it fails.
-- **Blockchain and crypto**: the engineering side. No price talk.
+- **Data and integration**: time-series data, integrations, protocols, and keeping data trustworthy across systems.
 - **Quantum computing**: learning in public, as a developer.
 
 This blog started in 2011 on [WordPress](https://vyhovskyy.wordpress.com/) and restarted here in 2027.

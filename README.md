@@ -3,7 +3,7 @@
 Personal blog of Liubomyr Vyhovskyi, built with [Astro](https://astro.build).
 
 - Posts live in `src/content/blog/*.md`. Set `draft: true` in a post's front matter to keep it out of the production build (drafts still show in `npm run dev`).
-- Tags `engineering`, `ai`, `blockchain` and `quantum` are the four topic pillars (see `src/consts.ts`).
+- Tags `engineering`, `ai`, `data` and `quantum` are the four topic pillars (see `src/consts.ts`).
 
 ```sh
 npm install
