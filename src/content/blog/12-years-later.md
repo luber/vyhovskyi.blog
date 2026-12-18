@@ -20,7 +20,7 @@ I'm restarting this blog because the industry is changing faster now than at any
 
 **Who writes the code.** This is the big one. A few years ago AI could autocomplete a line. Now coding agents can read a codebase, plan a change, write it, run the tests and open a pull request. On our projects we use Claude in every phase of the lifecycle, from design to code review and deployment. The job is moving from typing code to describing problems well and reviewing what comes back.
 
-**New kinds of systems.** Blockchains went from a curiosity to a real (if noisy) engineering field with its own security lessons. And quantum computing went from physics papers to machines you can run a circuit on from a laptop, while cryptographers are already replacing the algorithms it will one day break.
+**New kinds of systems.** Data stopped living in one database. A single system today can ingest readings from thousands of devices, stream them through queues and join them with a dozen external APIs, and most of the hard bugs live in those seams. And quantum computing went from physics papers to machines you can run a circuit on from a laptop, while cryptographers are already replacing the algorithms it will one day break.
 
 ## What didn't change
 
@@ -37,7 +37,7 @@ This blog will be a practitioner's notebook. Fewer predictions, more "I tried th
 
 - **Software engineering:** architecture, .NET, cloud native, and how the craft is changing.
 - **AI:** what actually works when you put AI into real engineering work, including where it fails.
-- **Blockchain and crypto:** the engineering side. Smart contracts, security, and honest verdicts on when a chain is the right tool. No price talk.
+- **Data and integration:** time-series data, integrations and protocols, and how to keep data trustworthy as it moves between systems.
 - **Quantum computing:** I'm learning this one in public, as a developer, starting from zero.
 
 I'll post every couple of weeks. Next up: I gave a coding agent a real feature to build in a real codebase, and I'll report how it went. Follow along via [RSS](/rss.xml).
