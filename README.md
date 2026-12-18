@@ -1,4 +1,4 @@
-# vyhovskyi.blog
+# vyhovskyi.dev
 
 Personal blog of Liubomyr Vyhovskyi, built with [Astro](https://astro.build).
 
