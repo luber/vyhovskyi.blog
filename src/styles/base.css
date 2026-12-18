@@ -34,7 +34,7 @@ main.container { padding-top: 3.5rem; padding-bottom: 4rem; min-height: 60vh; }
 .chip { font-family: var(--font-ui); font-size: 0.75rem; font-weight: 550; text-decoration: none; padding: 0.25rem 0.7rem; border-radius: var(--chip-radius, 999px); color: var(--chip-fg, var(--fg)); background: var(--chip-bg, var(--hover)); border: 1px solid var(--chip-border, transparent); }
 .chip-engineering { --c: var(--c-eng); }
 .chip-ai { --c: var(--c-ai); }
-.chip-blockchain { --c: var(--c-chain); }
+.chip-data { --c: var(--c-data); }
 .chip-quantum { --c: var(--c-quantum); }
 .chip[class*='chip-'] { color: var(--c, var(--fg)); background: color-mix(in srgb, var(--c, var(--fg)) 12%, transparent); border-color: color-mix(in srgb, var(--c, var(--fg)) 28%, transparent); }
 .chip:hover { background: color-mix(in srgb, var(--c, var(--fg)) 22%, transparent); }
@@ -55,7 +55,7 @@ main.container { padding-top: 3.5rem; padding-bottom: 4rem; min-height: 60vh; }
 .topic-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 1rem; margin-top: 2rem; }
 .topic-card { display: flex; flex-direction: column; gap: 0.4rem; padding: 1.4rem; border-radius: var(--card-radius-lg, 14px); text-decoration: none; color: var(--fg); border: 1px solid color-mix(in srgb, var(--c) 30%, var(--rule)); background: color-mix(in srgb, var(--c) 7%, var(--bg)); transition: transform .15s ease; }
 .topic-card:hover { transform: translateY(-2px); }
-.topic-engineering { --c: var(--c-eng); } .topic-ai { --c: var(--c-ai); } .topic-blockchain { --c: var(--c-chain); } .topic-quantum { --c: var(--c-quantum); }
+.topic-engineering { --c: var(--c-eng); } .topic-ai { --c: var(--c-ai); } .topic-data { --c: var(--c-data); } .topic-quantum { --c: var(--c-quantum); }
 .topic-name { font-family: var(--font-head); font-weight: 700; font-size: 1.15rem; color: var(--c); }
 .topic-blurb { color: var(--muted); font-size: 0.95rem; }
 .topic-count { font-family: var(--font-ui); font-size: 0.75rem; color: var(--muted); margin-top: 0.4rem; }
