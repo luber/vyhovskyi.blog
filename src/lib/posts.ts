@@ -1,7 +1,13 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 export async function getPosts() {
-  const posts = await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft);
+  // In production, hide drafts and posts scheduled for a future date.
+  // A daily scheduled deploy publishes them on their pubDate.
+  const now = Date.now();
+  const posts = await getCollection(
+    'blog',
+    ({ data }) => import.meta.env.DEV || (!data.draft && data.pubDate.valueOf() <= now),
+  );
   return posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
